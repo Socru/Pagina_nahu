@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda Pelonchas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Pelonchas</div>
+        <nav>
+            <a href="#hombre">Hombre</a>
+            <a href="#mujer">Mujer</a>
+            <a href="#calzado">Calzado</a>
+        </nav>
+        <div class="cart-icon" onclick="toggleCart()">
+            🛒 Carrito (<span id="cart-count">0</span>)
+        </div>
+    </header>
+
+    <main>
+        <section id="multimedia" class="media-section">
+            <h2>Conoce más de Pelonchas</h2>
+            <div class="media-grid">
+                
+
+                <div class="media-item">
+                    <h3>¡Promociones!</h3>
+                    <img src="media/ofertas.gif" alt="GIF de Ofertas">
+                </div>
+
+                <!-- 3. Video Promocional (Local) -->
+                <div class="media-item">
+                    <h3>Mira nuestra colección</h3>
+                    <video controls>
+                        <source src="media/video.mp4" type="video/mp4">
+                        Tu navegador no soporta el formato de video.
+                    </video>
+                </div>
+
+                <div class="media-item">
+                    <h3>Escucha nuestro anuncio</h3>
+                    <audio controls>
+                        <source src="media/audio.mp3" type="audio/mpeg">
+                        Tu navegador no soporta el formato de audio.
+                    </audio>
+                </div>
+                <div class="media-item">
+                    <h3>Guía de Tallas (PDF)</h3>
+                    <embed src="media/tallas.pdf" type="application/pdf" width="100%" height="200px">
+                </div>
+
+            </div>
+        </section>
+
+        <h2 id="hombre">Ropa para Hombre</h2>
+        <div class="productos-grid">
+            <div class="producto">
+                <img src="media/imagen1.jpg" alt="Playera Hombre">
+                <h3>Playera Básica</h3>
+                <p>$250.00</p>
+                <button onclick="agregarAlCarrito('Playera Básica', 250)">Agregar al carrito</button>
+            </div>
+            <div class="producto">
+                <img src="media/imagen2.jpg" alt="Pantalón Hombre">
+                <h3>Pantalón Mezclilla</h3>
+                <p>$500.00</p>
+                <button onclick="agregarAlCarrito('Pantalón Mezclilla', 500)">Agregar al carrito</button>
+            </div>
+            <div class="producto">
+                <img src="media/imagen3.jpg" alt="Chamarra Hombre">
+                <h3>Chamarra de Cuero</h3>
+                <p>$1200.00</p>
+                <button onclick="agregarAlCarrito('Chamarra de Cuero', 1200)">Agregar al carrito</button>
+            </div>
+            <div class="producto">
+                <img src="media/imagen4.jpg" alt="Camisa Hombre">
+                <h3>Camisa de Lino</h3>
+                <p>$600.00</p>
+                <button onclick="agregarAlCarrito('Camisa de Lino', 600)">Agregar al carrito</button>
+            </div>
+        </div>
+
+        <h2 id="mujer">Ropa para Mujer</h2>
+        <div class="productos-grid">
+            <div class="producto">
+                <img src="media/imagen5.jpg" alt="Blusa Mujer">
+                <h3>Blusa de Verano</h3>
+                <p>$280.00</p>
+                <button onclick="agregarAlCarrito('Blusa de Verano', 280)">Agregar al carrito</button>
+            </div>
+            <div class="producto">
+                <img src="media/imagen6.jpg" alt="Falda Mujer">
+                <h3>Falda Larga</h3>
+                <p>$450.00</p>
+                <button onclick="agregarAlCarrito('Falda Larga', 450)">Agregar al carrito</button>
+            </div>
+            <div class="producto">
+                <img src="media/imagen7.jpg" alt="Vestido Mujer">
+                <h3>Vestido Elegante</h3>
+                <p>$850.00</p>
+                <button onclick="agregarAlCarrito('Vestido Elegante', 850)">Agregar al carrito</button>
+            </div>
+            <div class="producto">
+                <img src="media/imagen8.jpg" alt="Abrigo Mujer">
+                <h3>Abrigo de Lana</h3>
+                <p>$1500.00</p>
+                <button onclick="agregarAlCarrito('Abrigo de Lana', 1500)">Agregar al carrito</button>
+            </div>
+        </div>
+
+        <h2 id="calzado">Calzado</h2>
+        <div class="productos-grid">
+            <div class="producto">
+                <img src="media/imagen9.jpg" alt="Tenis">
+                <h3>Tenis Urbanos</h3>
+                <p>$800.00</p>
+                <button onclick="agregarAlCarrito('Tenis Urbanos', 800)">Agregar al carrito</button>
+            </div>
+            <div class="producto">
+                <img src="media/imagen10.jpg" alt="Zapatos">
+                <h3>Zapatos de Vestir</h3>
+                <p>$950.00</p>
+                <button onclick="agregarAlCarrito('Zapatos de Vestir', 950)">Agregar al carrito</button>
+            </div>
+            <div class="producto">
+                <img src="media/imagen11.jpg" alt="Botas">
+                <h3>Botas de Cuero</h3>
+                <p>$1100.00</p>
+                <button onclick="agregarAlCarrito('Botas de Cuero', 1100)">Agregar al carrito</button>
+            </div>
+            <div class="producto">
+                <img src="media/imagen12.jpg" alt="Mocasines">
+                <h3>Mocasines</h3>
+                <p>$750.00</p>
+                <button onclick="agregarAlCarrito('Mocasines', 750)">Agregar al carrito</button>
+            </div>
+        </div>
+    </main>
+
+    <div id="cart-sidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <h2>Tu Carrito</h2>
+            <button class="close-btn" onclick="toggleCart()">❌</button>
+        </div>
+        <div id="cart-items" class="cart-items">
+            <!-- Los items del carrito aparecerán aquí -->
+        </div>
+        <div class="cart-footer">
+            <h3>Total: $<span id="cart-total">0.00</span></h3>
+            <button class="checkout-btn" onclick="pagar()">Proceder al Pago</button>
+        </div>
+    </div>
+    
+    <div id="overlay" class="overlay" onclick="toggleCart()"></div>
+    <footer>
+        <p>Elaborado por Nahu Lopez Preparatoria n.3</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
